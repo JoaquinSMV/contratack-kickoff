@@ -2,7 +2,7 @@
 
 - **Proyecto:** Contratack
 - **Eslogan:** *Ataca la oferta. Defiende tu contrato.*
-- **Logotipo:** _pendiente (assets/logo.png)_
+- **Logotipo:** ![Logo de Contratack](../assets/logo.svg) — escudo (*defiende tu contrato*) con un documento y una flecha ascendente (*ataca la oferta*).
 - **Autor y rol:** Joaquín Salvador Martín — Project Manager y desarrollador full-stack / IA
 - **Documento:** Documento de Inicio de Proyecto (DIP) — Kick-Off
 - **Versión:** v1.0
