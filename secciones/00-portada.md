@@ -10,4 +10,4 @@
 - **Módulo:** Modelos de Inteligencia Artificial — CFGS Big Data
 - **Profesor:** Carlos Basulto Pardo
 - **Centro:** IES La Marisma
-- **Repositorio:** _pendiente (URL de GitHub)_
+- **Repositorio:** https://github.com/JoaquinSMV/contratack-kickoff
