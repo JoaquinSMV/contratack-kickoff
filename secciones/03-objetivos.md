@@ -1,0 +1,38 @@
+# 3. Objetivos del proyecto
+
+## 3.1 Objetivo general
+
+**Desarrollar y desplegar una aplicación web multiplataforma basada en modelos de inteligencia artificial que permita a las personas que buscan empleo en España medir y mejorar el encaje de su currículum con una oferta de trabajo y detectar cláusulas irregulares en su contrato laboral antes de firmarlo.**
+
+El objetivo es verificable: al finalizar el proyecto existirá una aplicación accesible públicamente en la que un usuario podrá completar ambos flujos (análisis de CV frente a oferta y análisis de contrato) de principio a fin.
+
+## 3.2 Objetivos específicos
+
+Los objetivos específicos siguen el criterio SMART (específicos, medibles, alcanzables, relevantes y con plazo).
+
+| # | Objetivo específico | Indicador de éxito | Fecha estimada |
+|---|---|---|---|
+| OE1 | Definir el alcance, los requisitos y la planificación del proyecto en el Documento de Inicio de Proyecto (DIP). | DIP entregado en plazo con todas las secciones obligatorias y validado por el profesor. | 06/12/2026 |
+| OE2 | Construir un conjunto de datos de ofertas de empleo reales del mercado español para alimentar el módulo CVMatch y el panel de habilidades demandadas. | ≥ 2.000 ofertas recopiladas, limpiadas y almacenadas en la base de datos, con habilidades extraídas. | 31/01/2027 |
+| OE3 | Implementar el motor de encaje CV-oferta mediante *embeddings* semánticos y extracción de habilidades. | Porcentaje de encaje calculado en < 10 s y coincidencia ≥ 80 % entre las habilidades detectadas y una muestra de 50 ofertas etiquetadas manualmente. | 28/02/2027 |
+| OE4 | Implementar el módulo de análisis de contratos laborales capaz de detectar cláusulas irregulares y explicarlas en lenguaje sencillo. | Detección correcta (*recall*) ≥ 75 % de las cláusulas irregulares en un conjunto de prueba de 30 contratos anotados. | 31/03/2027 |
+| OE5 | Desarrollar una interfaz web *responsive* que permita completar cada flujo en pocos pasos. | Flujo completo en ≤ 4 pasos; puntuación SUS (System Usability Scale) ≥ 70 en pruebas con 10 usuarios. | 30/04/2027 |
+| OE6 | Desplegar la aplicación en la nube y validarla con usuarios reales. | Aplicación accesible por URL pública, con ≥ 20 usuarios de prueba y valoración media ≥ 4/5. | 31/05/2027 |
+| OE7 | Documentar técnicamente el proyecto y presentarlo públicamente. | README que permita a un tercero desplegar el proyecto; presentación final realizada y publicación del proyecto en LinkedIn. | 15/06/2027 |
+
+## 3.3 Restricciones y supuestos
+
+### Restricciones
+- **Tiempo:** el proyecto debe completarse dentro del curso académico 2026-2027, compaginándolo con el resto de módulos del ciclo. La fase de Kick-Off dispone de solo 5 días.
+- **Equipo:** el proyecto lo desarrolla una sola persona, que asume todos los roles (gestión, análisis, desarrollo, ciencia de datos, pruebas y documentación). Esto limita las horas disponibles y obliga a priorizar.
+- **Presupuesto:** coste cero o mínimo. Solo se usarán herramientas gratuitas, *tiers* gratuitos de servicios en la nube y créditos educativos; el gasto en APIs de modelos de lenguaje no superará 20 € durante todo el proyecto.
+- **Tecnología:** el hardware disponible es un ordenador personal sin GPU dedicada para entrenamiento, por lo que se usarán modelos preentrenados y ajustes ligeros en lugar de entrenar modelos grandes desde cero.
+- **Legales:** la aplicación tratará datos personales (CV y contratos), por lo que debe cumplir el RGPD y la LOPDGDD. La recopilación de ofertas debe respetar los términos de uso de cada portal. La aplicación orienta, pero no sustituye el asesoramiento jurídico profesional.
+- **Ámbito:** el análisis de contratos se limita a contratos laborales sujetos a la legislación española y en idioma español.
+
+### Supuestos
+- Se asume que los servicios gratuitos elegidos (alojamiento, base de datos y APIs de IA) mantendrán sus condiciones durante todo el desarrollo.
+- Se asume que existen suficientes ofertas de empleo públicas y accesibles para construir el conjunto de datos.
+- Se asume que es posible conseguir al menos 30 contratos laborales reales anonimizados o plantillas oficiales (por ejemplo, los modelos del SEPE) para construir el conjunto de prueba del módulo de contratos.
+- Se asume que se podrá contar con al menos 10-20 usuarios de prueba (compañeros de clase, familiares y contactos) para validar la aplicación.
+- Se asume que el profesor validará la idea sin cambios sustanciales de alcance.
