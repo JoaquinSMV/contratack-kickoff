@@ -4,7 +4,7 @@ Esta sección recoge las decisiones técnicas iniciales. No es un diseño defini
 
 ## 6.1 Diagrama de arquitectura
 
-![Arquitectura de Contratack](../assets/arquitectura.svg)
+![Arquitectura de Contratack](../assets/arquitectura.png)
 
 *Figura 1. Arquitectura por capas de Contratack.*
 
