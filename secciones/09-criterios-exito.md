@@ -5,7 +5,7 @@ El proyecto Contratack se considerará exitoso si, en la fecha de la presentaci�
 | ID | Criterio de éxito | Cómo se mide |
 |---|---|---|
 | CE1 | El **100 %** de los requisitos funcionales de prioridad alta y al menos el **75 %** de los de prioridad media están implementados y superan sus criterios de aceptación. | Lista de comprobación de los criterios de aceptación de la sección 4. |
-| CE2 | Los modelos de IA alcanzan las métricas de calidad definidas: **F1 ≥ 0,80** en la extracción de habilidades y ***recall* ≥ 0,75** en la detección de cláusulas irregulares. | Evaluación sobre los conjuntos de prueba anotados (T5.2). |
+| CE2 | Los modelos de IA alcanzan las métricas de calidad definidas: **F1 ≥ 0,80** en la extracción de habilidades y **recall ≥ 0,75** en la detección de cláusulas irregulares. | Evaluación sobre los conjuntos de prueba anotados (T5.2). |
 | CE3 | El análisis CV-oferta se completa en **≤ 10 segundos** en el 95 % de los casos. | Registro de tiempos de respuesta de la API en producción. |
 | CE4 | La aplicación obtiene una puntuación **SUS ≥ 70** y al menos el **90 %** de los usuarios de prueba completa un análisis sin ayuda. | Cuestionario SUS y observación en las pruebas de usabilidad (T5.3). |
 | CE5 | La aplicación está desplegada y accesible mediante una URL pública con una **disponibilidad ≥ 99 %** durante el último mes del proyecto. | Informe de UptimeRobot. |

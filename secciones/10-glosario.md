@@ -18,7 +18,7 @@
 | **pgvector** | Extensión de la base de datos PostgreSQL que permite guardar *embeddings* y buscar los más parecidos a uno dado. |
 | **PWA (Progressive Web App)** | Aplicación web que puede instalarse en el móvil o el ordenador y comportarse como una aplicación nativa, sin pasar por las tiendas de aplicaciones. |
 | **RAG (Generación aumentada por recuperación)** | Técnica que, antes de que un LLM responda, busca información relevante en una fuente fiable (en este caso, la legislación laboral) y se la proporciona para que la respuesta se base en ella. |
-| ***Recall* (exhaustividad)** | Proporción de los casos que el modelo debía detectar que realmente ha detectado. Un *recall* de 0,75 significa que encuentra 3 de cada 4 cláusulas irregulares. |
+| **Recall (exhaustividad)** | Proporción de los casos que el modelo debía detectar que realmente ha detectado. Un *recall* de 0,75 significa que encuentra 3 de cada 4 cláusulas irregulares. |
 | **RGPD** | Reglamento General de Protección de Datos de la Unión Europea, que regula cómo se recogen, usan y protegen los datos personales. |
 | **Scraping** | Recopilación automática de información de páginas web mediante un programa. |
 | **SUS (System Usability Scale)** | Cuestionario estándar de 10 preguntas que mide la facilidad de uso de un sistema con una puntuación de 0 a 100; por encima de 68 se considera superior a la media. |
