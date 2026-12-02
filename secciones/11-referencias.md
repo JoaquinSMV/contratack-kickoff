@@ -10,6 +10,8 @@ Eurostat. (s.f.). *Unemployment statistics*. Recuperado el 1 de diciembre de 202
 
 Gibbons, S. (2018, 14 de enero). *Empathy mapping: The first step in design thinking*. Nielsen Norman Group. https://www.nngroup.com/articles/empathy-mapping/
 
+Groq. (s.f.). *GroqCloud documentation*. Recuperado el 2 de diciembre de 2026, de https://console.groq.com/docs
+
 Honnibal, M., Montani, I., Van Landeghem, S. y Boyd, A. (2020). *spaCy: Industrial-strength natural language processing in Python*. Zenodo. https://doi.org/10.5281/zenodo.1212303
 
 IEEE. (1998). *IEEE recommended practice for software requirements specifications* (IEEE Std 830-1998). https://doi.org/10.1109/IEEESTD.1998.88286
