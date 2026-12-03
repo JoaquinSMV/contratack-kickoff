@@ -1,35 +1,39 @@
 # 6. Arquitectura y stack tecnológico propuesto
 
-Esta sección recoge las decisiones técnicas iniciales. No es un diseño definitivo, sino una propuesta justificada que se refinará en la fase F2 (Diseño de la arquitectura y prototipado UI).
+En este apartado vamos a explicar las decisiones técnicas con las que arrancamos. No es un diseño definitivo, ya que lo iremos afinando en la fase F2 (Diseño de la arquitectura y prototipado UI), pero sí he querido justificar cada elección.
 
 ## 6.1 Diagrama de arquitectura
+
+En primer lugar, tal y como nos exige el enunciado, hemos hecho el diagrama de bloques en draw.io. Nos queda de la siguiente forma:
 
 ![Arquitectura de Contratack](../assets/arquitectura.png)
 
 *Figura 1. Arquitectura por capas de Contratack.*
 
-Contratack sigue una **arquitectura cliente-servidor en capas**, con una API REST que separa la interfaz de la lógica de negocio y de los modelos de IA:
+La arquitectura es cliente-servidor por capas. Entre la interfaz y todo lo demás ponemos una API REST, con lo cual la parte visual no sabe nada de cómo funcionan los modelos de IA por dentro. Vamos capa por capa:
 
-1. **Capa de presentación.** Una aplicación web progresiva (PWA) en React que funciona en cualquier navegador y puede instalarse en el móvil como una app nativa. Se comunica con el backend mediante peticiones HTTPS con datos en JSON y un token JWT que identifica al usuario.
-2. **Capa de aplicación.** Una API REST en FastAPI, empaquetada en un contenedor Docker, que contiene un servicio por módulo: usuarios, CVMatch, contratos y panel e informes. Cada servicio valida los datos de entrada, orquesta los modelos de IA y guarda los resultados.
-3. **Capa de inteligencia artificial.** Los componentes de IA son independientes de la API para poder sustituirlos o mejorarlos sin tocar el resto:
-   - **Extracción de documentos:** obtiene el texto de los PDF/DOCX (PyMuPDF) y de las fotografías (Tesseract OCR).
-   - **Embeddings semánticos:** convierten el CV y la oferta en vectores numéricos y calculan su similitud. Es la base del porcentaje de encaje.
-   - **Extracción de habilidades:** un modelo de reconocimiento de entidades (spaCy) combinado con un diccionario de habilidades identifica las competencias de CV y ofertas.
-   - **Clasificador de cláusulas:** un modelo de clasificación de texto (scikit-learn sobre *embeddings*) combinado con reglas legales explícitas (p. ej. el máximo del periodo de prueba) marca las cláusulas irregulares.
-   - **Generación y explicación (LLM + RAG):** un modelo de lenguaje genera el CV adaptado y explica cada resultado. Para el análisis de contratos se usa recuperación aumentada (RAG): antes de responder, el sistema busca los artículos relevantes del Estatuto de los Trabajadores y del convenio, y se los proporciona al modelo para que sus explicaciones se basen en la ley y no en su memoria.
-4. **Capa de datos.** PostgreSQL con la extensión **pgvector**, que permite guardar en la misma base de datos tanto los datos relacionales (usuarios, ofertas, análisis) como los vectores de los *embeddings*, y hacer búsquedas por similitud. Los documentos originales se guardan en un almacenamiento de archivos separado y se eliminan automáticamente a los 30 días.
-5. **Pipeline de datos.** Un proceso programado semanalmente recopila ofertas públicas, las limpia, elimina duplicados, extrae sus habilidades y las carga en la base de datos. Alimenta el panel de habilidades demandadas y mejora la extracción de habilidades.
+- Capa de presentación: Una aplicación web progresiva (PWA) hecha con React. Funciona en cualquier navegador y además se puede instalar en el móvil como si fuera una app normal. Se comunica con el backend por HTTPS, mandando los datos en JSON y un token JWT (una especie de credencial firmada) que dice qué usuario hace la petición.
+- Capa de aplicación: Una API REST hecha con FastAPI y metida en un contenedor Docker. Tiene un servicio por módulo (usuarios, CVMatch, contratos y panel e informes); cada servicio comprueba los datos que le llegan, llama a los modelos de IA que hagan falta y guarda el resultado.
+- Capa de inteligencia artificial: He decidido separarla de la API para poder cambiar o mejorar un modelo sin tocar el resto. Dentro tenemos:
+  - Extracción de documentos: Saca el texto de los PDF y DOCX con PyMuPDF, y de las fotos con Tesseract OCR (reconocimiento de texto en imágenes).
+  - Embeddings semánticos: Convierten el CV y la oferta en vectores de números y calculan lo parecidos que son. De aquí sale el porcentaje de encaje.
+  - Extracción de habilidades: Un modelo de spaCy que reconoce entidades, junto con un diccionario de habilidades, para sacar las competencias del CV y de la oferta.
+  - Clasificador de cláusulas: Un modelo de scikit-learn que clasifica el texto de cada cláusula, apoyado en reglas legales concretas (por ejemplo, el máximo del periodo de prueba).
+  - Generación y explicación (LLM + RAG): El modelo de lenguaje genera el CV adaptado y explica los resultados. En los contratos usamos RAG (generación aumentada por recuperación), es decir, antes de que el modelo responda buscamos los artículos del Estatuto de los Trabajadores y del convenio que tienen que ver, y se los pasamos, para que la explicación salga de la ley y no de lo que el modelo "recuerda".
+- Capa de datos: PostgreSQL con la extensión pgvector, que nos deja guardar en la misma base de datos los datos normales (usuarios, ofertas, análisis) y los vectores de los embeddings, y buscar por parecido. Los documentos originales van a un almacenamiento de archivos aparte y se borran solos a los 30 días.
+- Pipeline de datos: Un proceso que se ejecuta una vez por semana, recoge ofertas públicas, las limpia, quita las repetidas, saca sus habilidades y las guarda en la base de datos. De aquí se alimenta el panel de habilidades más pedidas.
 
-**Servicios externos:** autenticación (Supabase Auth con correo y Google), API del modelo de lenguaje (Groq, con Mistral o Gemini como respaldo), fuentes legales públicas (BOE, convenios colectivos, salario mínimo interprofesional) y portales de empleo.
+Por último, los servicios externos que usamos son la autenticación (Supabase Auth, con correo y con Google), la API del modelo de lenguaje (Groq, con Mistral o Gemini de respaldo), las fuentes legales públicas (BOE, convenios colectivos y salario mínimo interprofesional) y los portales de empleo.
 
 ### Flujo principal: análisis CV-oferta
-1. El usuario sube su CV y pega la oferta en la PWA.
-2. La API extrae el texto de ambos documentos y elimina los datos personales identificativos (nombre, DNI, dirección) antes de cualquier llamada externa.
-3. Se calculan los *embeddings* y la similitud entre CV y oferta (porcentaje de encaje).
-4. Se extraen las habilidades de ambos textos y se comparan (habilidades que faltan).
+Para que se entienda cómo encajan las capas, este sería el recorrido cuando un usuario analiza su CV contra una oferta:
+
+1. El usuario sube su CV y pega la oferta en la aplicación.
+2. La API saca el texto de los dos documentos y quita los datos personales (nombre, DNI, dirección) antes de mandar nada fuera.
+3. Calculamos los embeddings y lo parecidos que son el CV y la oferta, que es el porcentaje de encaje.
+4. Sacamos las habilidades de los dos textos y las comparamos para ver cuáles faltan.
 5. El LLM genera el CV adaptado y la explicación de los resultados.
-6. El resultado se guarda en la base de datos y se muestra al usuario.
+6. Guardamos el resultado en la base de datos y se lo mostramos al usuario.
 
 ## 6.2 Stack tecnológico
 

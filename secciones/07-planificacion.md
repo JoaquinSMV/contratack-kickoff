@@ -1,8 +1,12 @@
 # 7. Diagrama de planificación
 
-La planificación cubre el curso 2026-2027, desde el Kick-Off (diciembre de 2026) hasta la presentación final (junio de 2027). Al tratarse de un proyecto individual compaginado con el resto de módulos del ciclo, se estima una dedicación media de **10-11 horas semanales**, con picos en las semanas de entrega. Las fases son secuenciales para que una sola persona pueda centrarse en un bloque de trabajo cada vez, y las fechas coinciden con las de los objetivos específicos (sección 3.2).
+En este apartado vamos a ver cómo vamos a repartir el trabajo a lo largo del curso 2026-2027, desde el Kick-Off en diciembre hasta la presentación final en junio.
+
+Al hacer el proyecto yo solo y a la vez que el resto de módulos, he calculado una dedicación de unas **10-11 horas por semana**, con algo más en las semanas de entrega. He puesto las fases una detrás de otra para centrarme en un bloque cada vez, y las fechas cuadran con las de los objetivos específicos (apartado 3.2).
 
 ## 7.1 Diagrama de Gantt
+
+El diagrama de Gantt con las seis fases que pide el enunciado nos queda así:
 
 ![Diagrama de Gantt de Contratack](../assets/gantt.svg)
 
@@ -22,7 +26,7 @@ La planificación cubre el curso 2026-2027, desde el Kick-Off (diciembre de 2026
 - **28/02/2027 — MVP de CVMatch.** El módulo *Ataca la oferta* funciona de principio a fin en el backend. Es el punto de control más importante: si hay retraso, se aplica el plan de contingencia del riesgo R1 (sección 8).
 - **15/06/2027 — Presentación final.**
 
-La fase F2 incluye el periodo de vacaciones de Navidad, por lo que se le asigna una duración mayor con una carga horaria semanal menor.
+A la fase F2 le he dado más semanas pero menos horas por semana, ya que coincide con las vacaciones de Navidad.
 
 ## 7.2 Desglose de tareas (WBS simplificado)
 
@@ -83,4 +87,4 @@ La fase F2 incluye el periodo de vacaciones de Navidad, por lo que se le asigna 
 | F6 | 36 | 12 % | 4,5 | 8 |
 | **Total** | **296** | **100 %** | **28,5** | **10,4 (media)** |
 
-Las fases F3 y F4 concentran la mitad del esfuerzo porque incluyen el desarrollo de los modelos de IA. La carga de F1 es alta porque coincide con la semana de entrega del Kick-Off.
+Las fases F3 y F4 se llevan la mitad de las horas, ya que es donde desarrollamos los modelos de IA. F1 tiene muchas horas en una sola semana porque coincide con la entrega de este documento.

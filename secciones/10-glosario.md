@@ -1,5 +1,7 @@
 # 10. Glosario de términos
 
+En este apartado recogemos los términos técnicos y del ámbito laboral que aparecen en el documento:
+
 | Término | Definición |
 |---|---|
 | **API REST** | Interfaz que permite a dos programas comunicarse a través de internet mediante peticiones HTTP estándar. En Contratack conecta la aplicación web con el backend. |

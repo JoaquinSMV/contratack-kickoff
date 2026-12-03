@@ -1,6 +1,6 @@
 # 9. Criterios de éxito del proyecto
 
-El proyecto Contratack se considerará exitoso si, en la fecha de la presentación final (15/06/2027), se cumplen las siguientes condiciones medibles:
+En este apartado vamos a definir qué tiene que cumplirse para dar el proyecto por bueno. Consideraremos que Contratack ha salido bien si, el día de la presentación final (15/06/2027), se cumple lo siguiente:
 
 | ID | Criterio de éxito | Cómo se mide |
 |---|---|---|

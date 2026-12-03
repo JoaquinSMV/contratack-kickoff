@@ -1,14 +1,16 @@
 # 3. Objetivos del proyecto
 
+En este apartado vamos a fijar qué queremos conseguir con el proyecto, en tres niveles: el objetivo general, los objetivos específicos y las restricciones y supuestos de los que partimos.
+
 ## 3.1 Objetivo general
 
 **Desarrollar y desplegar una aplicación web multiplataforma basada en modelos de inteligencia artificial que permita a las personas que buscan empleo en España medir y mejorar el encaje de su currículum con una oferta de trabajo y detectar cláusulas irregulares en su contrato laboral antes de firmarlo.**
 
-El objetivo es verificable: al finalizar el proyecto existirá una aplicación accesible públicamente en la que un usuario podrá completar ambos flujos (análisis de CV frente a oferta y análisis de contrato) de principio a fin.
+Este objetivo se puede comprobar: al terminar el proyecto deberemos tener una aplicación accesible desde internet en la que un usuario pueda hacer los dos análisis (CV frente a oferta y análisis de contrato) de principio a fin.
 
 ## 3.2 Objetivos específicos
 
-Los objetivos específicos siguen el criterio SMART (específicos, medibles, alcanzables, relevantes y con plazo).
+Para los objetivos específicos hemos seguido el criterio SMART, que significa que cada uno tiene que ser específico, medible, alcanzable, relevante y con fecha:
 
 | # | Objetivo específico | Indicador de éxito | Fecha estimada |
 |---|---|---|---|
@@ -31,8 +33,8 @@ Los objetivos específicos siguen el criterio SMART (específicos, medibles, alc
 - **Ámbito:** el análisis de contratos se limita a contratos laborales sujetos a la legislación española y en idioma español.
 
 ### Supuestos
-- Se asume que los servicios gratuitos elegidos (alojamiento, base de datos y APIs de IA) mantendrán sus condiciones durante todo el desarrollo.
-- Se asume que existen suficientes ofertas de empleo públicas y accesibles para construir el conjunto de datos.
-- Se asume que es posible conseguir al menos 30 contratos laborales reales anonimizados o plantillas oficiales (por ejemplo, los modelos del SEPE) para construir el conjunto de prueba del módulo de contratos.
-- Se asume que se podrá contar con al menos 10-20 usuarios de prueba (compañeros de clase, familiares y contactos) para validar la aplicación.
-- Se asume que el profesor validará la idea sin cambios sustanciales de alcance.
+- Partimos de que los servicios gratuitos elegidos (alojamiento, base de datos y APIs de IA) mantendrán sus condiciones durante todo el desarrollo.
+- Partimos de que existen suficientes ofertas de empleo públicas y accesibles para construir el conjunto de datos.
+- Partimos de que es posible conseguir al menos 30 contratos laborales reales anonimizados o plantillas oficiales (por ejemplo, los modelos del SEPE) para construir el conjunto de prueba del módulo de contratos.
+- Partimos de que se podrá contar con al menos 10-20 usuarios de prueba (compañeros de clase, familiares y contactos) para validar la aplicación.
+- Partimos de que el profesor validará la idea sin cambios sustanciales de alcance.

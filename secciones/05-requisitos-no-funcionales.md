@@ -1,6 +1,8 @@
 # 5. Requisitos no funcionales
 
-Los requisitos no funcionales describen **cómo** debe ser Contratack: su calidad, rendimiento, seguridad y restricciones técnicas. Cada uno incluye una métrica o umbral verificable.
+En este apartado vamos a definir cómo tiene que ser Contratack: su rendimiento, seguridad, calidad y límites técnicos. Cada requisito lleva una métrica o un umbral para poder comprobarlo.
+
+Las seis primeras categorías son las que pide el enunciado. Como no se especifica qué poner en el séptimo, introduzco además privacidad, precisión de los modelos, explicabilidad y coste, ya que en un proyecto de IA que trabaja con CV y contratos son cosas que hay que medir:
 
 | ID | Categoría | Descripción | Métrica o umbral | Prioridad |
 |---|---|---|---|---|

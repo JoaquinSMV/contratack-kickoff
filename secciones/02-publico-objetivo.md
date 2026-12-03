@@ -1,6 +1,8 @@
 # 2. Público objetivo y perfiles de usuario
 
-Contratack se dirige a personas que buscan empleo en España y que necesitan ayuda en dos momentos críticos: cuando aplican a una oferta y cuando reciben un contrato. España mantiene una de las tasas de desempleo juvenil más altas de la Unión Europea (Eurostat), y una parte importante de la población activa cambia de empleo o de sector varias veces a lo largo de su vida laboral. Estos dos hechos definen los segmentos principales de la aplicación.
+En este apartado vamos a describir a quién va dirigida la aplicación. Contratack es para personas que buscan trabajo en España y que necesitan ayuda en dos momentos: cuando aplican a una oferta y cuando reciben un contrato.
+
+Según Eurostat, España tiene una de las tasas de paro juvenil más altas de la Unión Europea, y además mucha gente cambia de trabajo o de sector varias veces a lo largo de su vida. De ahí salen los dos segmentos principales.
 
 ## 2.1 Segmentación del público
 
@@ -24,6 +26,8 @@ Contratack se dirige a personas que buscan empleo en España y que necesitan ayu
 
 ### Segmento C (secundario) — Orientadores laborales
 
+Como no se especifica en el enunciado un máximo de segmentos, introduzco un tercero, secundario, ya que los orientadores pueden usar la aplicación con muchas personas a la vez.
+
 | Aspecto | Descripción |
 |---|---|
 | Demografía | 25-60 años. Personal de servicios de orientación de centros educativos, servicios públicos de empleo, ONG y sindicatos. |
@@ -32,6 +36,8 @@ Contratack se dirige a personas que buscan empleo en España y que necesitan ayu
 | Frecuencia de uso | **Alta:** uso diario como herramienta de apoyo en sus sesiones de orientación. |
 
 ## 2.2 User Personas
+
+A continuación, para cada segmento principal hemos creado una User Persona, es decir, un usuario inventado pero realista que nos sirve para pensar la aplicación desde su punto de vista. Cada una lleva su mapa de empatía, siguiendo el método de Nielsen Norman Group.
 
 ### Persona 1 — Lucía Romero, 23 años
 
@@ -85,7 +91,9 @@ Contratack se dirige a personas que buscan empleo en España y que necesitan ayu
 | **Esfuerzos (dolores)** | Brecha digital. No sabe traducir su experiencia a otro sector. Miedo a firmar un contrato desfavorable por necesidad. |
 | **Resultados (ganancias)** | Ver que su experiencia tiene valor en otros sectores. Saber qué formación concreta le falta. Firmar un contrato justo y entendido. |
 
-## 2.3 Conclusiones para el diseño
-- **Lucía** exige una experiencia rápida y moderna, centrada en el porcentaje de encaje y en el CV adaptado: el módulo *Ataca la oferta* es su prioridad.
-- **Antonio** exige una interfaz muy sencilla, explicaciones sin tecnicismos y confianza en los resultados: el módulo *Defiende tu contrato* y el lenguaje claro son clave para él.
-- Ambos perfiles justifican requisitos de usabilidad estrictos (ver RNF de usabilidad) y que cada resultado de la IA vaya acompañado de una explicación comprensible.
+## 2.3 Qué nos aportan las personas para el diseño
+Con las dos personas sacamos varias decisiones para el diseño:
+
+- Lucía: Quiere algo rápido y moderno, y lo que más le importa es el porcentaje de encaje y el CV adaptado, con lo cual su módulo es *Ataca la oferta*.
+- Antonio: Necesita una interfaz muy sencilla, explicaciones sin tecnicismos y poder fiarse de lo que le dice la aplicación, así que para él pesa más *Defiende tu contrato*.
+- Los dos: Justifican que pongamos requisitos de usabilidad exigentes (ver RNF-03) y que cada resultado de la IA vaya con una explicación que se entienda.

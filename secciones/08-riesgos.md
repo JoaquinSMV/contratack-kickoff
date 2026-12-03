@@ -1,8 +1,8 @@
 # 8. Análisis de riesgos
 
-Se han identificado los riesgos que con mayor probabilidad pueden afectar al alcance, al plazo, a la calidad o al cumplimiento legal del proyecto. Para cada uno se indica su probabilidad, su impacto y un plan de mitigación con acciones preventivas y, cuando procede, un plan de contingencia si el riesgo llega a producirse.
+En este apartado vamos a ver los riesgos que más pueden afectar al proyecto, ya sea al alcance, a los plazos, a la calidad o a la parte legal. Para cada uno indicamos la probabilidad, el impacto y un plan de mitigación con lo que haremos para evitarlo y, cuando tiene sentido, qué haremos si llega a pasar (contingencia).
 
-**Nivel de riesgo** = combinación de probabilidad e impacto. Los riesgos de nivel crítico se revisan semanalmente en el tablero de GitHub Projects.
+El nivel de riesgo sale de juntar probabilidad e impacto. Los de nivel crítico los revisaremos cada semana en el tablero de GitHub Projects.
 
 | ID | Riesgo identificado | Probabilidad | Impacto | Nivel | Plan de mitigación |
 |---|---|---|---|---|---|
@@ -18,10 +18,12 @@ Se han identificado los riesgos que con mayor probabilidad pueden afectar al alc
 
 ## 8.1 Matriz de riesgos
 
+Como no se especifica en el enunciado, introduzco además una matriz que coloca cada riesgo según su probabilidad y su impacto:
+
 | Probabilidad \ Impacto | Bajo | Medio | Alto |
 |---|---|---|---|
 | **Alta** | R9 | R8 | **R1** |
 | **Media** | — | R3, R4, R7 | R2, R6 |
 | **Baja** | — | — | R5 |
 
-El riesgo más importante es **R1 (alcance excesivo)**, coherente con que el proyecto lo desarrolla una sola persona. Por ese motivo la priorización de requisitos (sección 4) y el hito del MVP del 28/02/2027 (sección 7) se han diseñado específicamente para controlarlo.
+El que más me preocupa es R1 (alcance excesivo), ya que hago el proyecto yo solo; por eso la prioridad de los requisitos (apartado 4) y el hito del MVP del 28/02/2027 (apartado 7) están pensados para controlarlo.

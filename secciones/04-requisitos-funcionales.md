@@ -1,6 +1,8 @@
 # 4. Requisitos funcionales
 
-Los requisitos funcionales describen **qué** debe hacer Contratack, redactados desde la perspectiva del usuario. Siguiendo las recomendaciones de la norma IEEE 830, cada requisito tiene un identificador único, una prioridad y un criterio de aceptación verificable.
+En este apartado vamos a definir qué debe hacer Contratack, escrito desde el punto de vista del usuario. Para ello, he seguido las recomendaciones de la norma IEEE 830: cada requisito lleva un identificador, una prioridad y un criterio de aceptación que se pueda comprobar.
+
+Para leer las tablas hay que tener en cuenta lo siguiente:
 
 **Prioridades:** **Alta** = imprescindible para el producto mínimo viable (MVP) · **Media** = importante, se implementa tras el MVP · **Baja** = deseable si el tiempo lo permite.
 
@@ -54,4 +56,4 @@ Los requisitos funcionales describen **qué** debe hacer Contratack, redactados 
 | Baja | 2 | RF-10, RF-19 |
 | **Total** | **19** | |
 
-El MVP se centra en la gestión de usuarios y en el módulo *Ataca la oferta*. El módulo *Defiende tu contrato* se desarrolla a continuación con prioridad media, lo que reduce el riesgo de alcance excesivo al tratarse de un proyecto individual (ver análisis de riesgos).
+He decidido que el MVP sea la gestión de usuarios y el módulo *Ataca la oferta*, y dejar *Defiende tu contrato* con prioridad media para hacerlo después, ya que al hacer el proyecto yo solo el mayor riesgo es abarcar demasiado (ver riesgo R1).
