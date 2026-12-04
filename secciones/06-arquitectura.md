@@ -20,10 +20,10 @@ La arquitectura es cliente-servidor por capas. Entre la interfaz y todo lo demá
   - Extracción de habilidades: Un modelo de spaCy que reconoce entidades, junto con un diccionario de habilidades, para sacar las competencias del CV y de la oferta.
   - Clasificador de cláusulas: Un modelo de scikit-learn que clasifica el texto de cada cláusula, apoyado en reglas legales concretas (por ejemplo, el máximo del periodo de prueba).
   - Generación y explicación (LLM + RAG): El modelo de lenguaje genera el CV adaptado y explica los resultados. En los contratos uso RAG (generación aumentada por recuperación), es decir, antes de que el modelo responda la aplicación busca los artículos del Estatuto de los Trabajadores y del convenio que tienen que ver, y se los pasa, para que la explicación salga de la ley y no de lo que el modelo "recuerda".
-- Capa de datos: PostgreSQL con la extensión pgvector, que nos deja guardar en la misma base de datos los datos normales (usuarios, ofertas, análisis) y los vectores de los embeddings, y buscar por parecido. Los documentos originales van a un almacenamiento de archivos aparte y se borran solos a los 30 días.
+- Capa de datos: PostgreSQL con la extensión pgvector, que deja guardar en la misma base de datos los datos normales (usuarios, ofertas, análisis) y los vectores de los embeddings, y buscar por parecido. Los documentos originales van a un almacenamiento de archivos aparte y se borran solos a los 30 días.
 - Pipeline de datos: Un proceso que se ejecuta una vez por semana, recoge ofertas públicas, las limpia, quita las repetidas, saca sus habilidades y las guarda en la base de datos. De aquí se alimenta el panel de habilidades más pedidas.
 
-Por último, los servicios externos que usamos son la autenticación (Supabase Auth, con correo y con Google), la API del modelo de lenguaje (Groq, con Mistral o Gemini de respaldo), las fuentes legales públicas (BOE, convenios colectivos y salario mínimo interprofesional) y los portales de empleo.
+Por último, los servicios externos que uso son la autenticación (Supabase Auth, con correo y con Google), la API del modelo de lenguaje (Groq, con Mistral o Gemini de respaldo), las fuentes legales públicas (BOE, convenios colectivos y salario mínimo interprofesional) y los portales de empleo.
 
 ### Flujo principal: análisis CV-oferta
 Para que se entienda cómo encajan las capas, este sería el recorrido cuando un usuario analiza su CV contra una oferta:
@@ -31,7 +31,7 @@ Para que se entienda cómo encajan las capas, este sería el recorrido cuando un
 1. El usuario sube su CV y pega la oferta en la aplicación.
 2. La API saca el texto de los dos documentos y quita los datos personales (nombre, DNI, dirección) antes de mandar nada fuera.
 3. La API calcula los embeddings y lo parecidos que son el CV y la oferta, que es el porcentaje de encaje.
-4. Saca las habilidades de los dos textos y las comparamos para ver cuáles faltan.
+4. Saca las habilidades de los dos textos y las compara para ver cuáles faltan.
 5. El LLM genera el CV adaptado y la explicación de los resultados.
 6. El resultado se guarda en la base de datos y se le muestra al usuario.
 
