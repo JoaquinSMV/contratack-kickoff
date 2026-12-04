@@ -1,10 +1,10 @@
 # 1. Resumen ejecutivo
 
 ## ¿Qué es el proyecto?
-Contratack es una aplicación multiplataforma con inteligencia artificial que acompaña a la persona que busca trabajo durante todo el proceso, desde que encuentra una oferta hasta que firma el contrato. El lema del proyecto lo resume bastante bien: *«Ataca la oferta. Defiende tu contrato.»*
+Contratack es una aplicación multiplataforma con inteligencia artificial que acompaña a la persona que busca trabajo durante todo el proceso, desde que encuentra una oferta hasta que firma el contrato. El lema del proyecto lo resume bastante bien: *"Ataca la oferta. Defiende tu contrato."*
 
 ## ¿Qué problema resuelve?
-Buscar trabajo en España es un proceso largo. Mandamos decenas de currículums sin recibir respuesta y no sabemos hasta qué punto encajamos con cada oferta ni qué deberíamos mejorar; además, muchas empresas usan filtros automáticos que descartan el CV antes de que lo lea una persona.
+Buscar trabajo en España es un proceso largo. Mandamos decenas de currículums sin recibir respuesta y no sabemos hasta qué punto encajamos con cada oferta ni qué deberíamos mejorar. Encima, muchas empresas usan filtros automáticos que descartan el CV antes de que lo lea una persona.
 
 Y cuando por fin llega una oferta, casi nadie se lee el contrato con detalle. Periodos de prueba más largos de lo permitido, cláusulas abusivas o salarios por debajo del convenio colectivo pasan desapercibidos, ya que el lenguaje jurídico cuesta entenderlo y un abogado cuesta dinero.
 
@@ -20,7 +20,7 @@ La aplicación tiene dos módulos que comparten la misma forma de procesar los d
 ## ¿Cuál es el valor diferencial?
 Lo que existe ahora cubre solo una parte del proceso. Los portales de empleo publican ofertas, hay herramientas que mejoran el CV y, para revisar un contrato, hay que ir a un abogado o a un sindicato.
 
-Contratack junta los dos momentos en una sola aplicación, pensada para la legislación laboral española y gratuita para el candidato. Además, he decidido que cada resultado vaya siempre con su explicación, para que el usuario sepa por qué la aplicación le dice lo que le dice.
+Contratack junta los dos momentos en una sola aplicación, pensada para la legislación laboral española y gratuita para el candidato. También he decidido que cada resultado vaya siempre con su explicación, para que el usuario sepa por qué la aplicación le dice lo que le dice.
 
 ## ¿Cuál es el objetivo principal del proyecto en este ciclo formativo?
 Diseñar, desarrollar y desplegar un producto mínimo viable (MVP) de Contratack que funcione de principio a fin, usando modelos de inteligencia artificial reales (*embeddings*, clasificación de texto y un LLM), y probarlo con usuarios reales antes de la presentación final del curso.

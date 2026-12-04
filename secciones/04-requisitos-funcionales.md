@@ -4,9 +4,9 @@ En este apartado vamos a definir qué debe hacer Contratack, escrito desde el pu
 
 Para leer las tablas hay que tener en cuenta lo siguiente:
 
-**Prioridades:** **Alta** = imprescindible para el producto mínimo viable (MVP) · **Media** = importante, se implementa tras el MVP · **Baja** = deseable si el tiempo lo permite.
+- Prioridad: Alta es imprescindible para el producto mínimo viable (MVP), Media se hará después del MVP y Baja solo si da tiempo.
 
-**Módulos:** **USR** = Gestión de usuarios · **CVM** = Ataca la oferta (CVMatch) · **CON** = Defiende tu contrato (LetraPequeña) · **DAT** = Datos y panel de mercado · **INF** = Informes e historial.
+- Módulos: USR es gestión de usuarios, CVM es Ataca la oferta (CVMatch), CON es Defiende tu contrato (LetraPequeña), DAT son los datos y el panel de mercado e INF los informes y el historial.
 
 ## 4.1 Gestión de usuarios (USR)
 
@@ -17,7 +17,7 @@ Para leer las tablas hay que tener en cuenta lo siguiente:
 | RF-03 | Gestión del perfil | El usuario puede consultar y editar sus datos básicos (nombre, sector de interés, provincia). | Media | Los cambios guardados se muestran correctamente al recargar la página. | USR |
 | RF-04 | Eliminación de cuenta y datos | El usuario puede eliminar su cuenta y todos los documentos asociados (derecho de supresión del RGPD). | Alta | Tras confirmar la eliminación, la cuenta, los CV, los contratos y los informes desaparecen de la base de datos y del almacenamiento. | USR |
 
-## 4.2 Ataca la oferta — CVMatch (CVM)
+## 4.2 Ataca la oferta: CVMatch (CVM)
 
 | ID | Nombre | Descripción | Prioridad | Criterio de aceptación | Módulo |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Para leer las tablas hay que tener en cuenta lo siguiente:
 | RF-09 | Generación de CV adaptado | El sistema genera, con un modelo de lenguaje, una versión del CV adaptada a la oferta sin inventar experiencia ni formación. | Alta | El CV generado puede descargarse en PDF; solo reformula y reordena información presente en el CV original. | CVM |
 | RF-10 | Simulación de entrevista | El sistema genera preguntas de entrevista probables para la oferta y da feedback a las respuestas escritas del usuario. | Baja | Se generan al menos 5 preguntas relacionadas con la oferta y se devuelve feedback a cada respuesta. | CVM |
 
-## 4.3 Defiende tu contrato — LetraPequeña (CON)
+## 4.3 Defiende tu contrato: LetraPequeña (CON)
 
 | ID | Nombre | Descripción | Prioridad | Criterio de aceptación | Módulo |
 |---|---|---|---|---|---|

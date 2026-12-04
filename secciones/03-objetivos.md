@@ -25,12 +25,12 @@ Para los objetivos específicos hemos seguido el criterio SMART, que significa q
 ## 3.3 Restricciones y supuestos
 
 ### Restricciones
-- **Tiempo:** el proyecto debe completarse dentro del curso académico 2026-2027, compaginándolo con el resto de módulos del ciclo. La fase de Kick-Off dispone de solo 5 días.
-- **Equipo:** el proyecto lo desarrolla una sola persona, que asume todos los roles (gestión, análisis, desarrollo, ciencia de datos, pruebas y documentación). Esto limita las horas disponibles y obliga a priorizar.
-- **Presupuesto:** coste cero o mínimo. Solo se usarán herramientas gratuitas, *tiers* gratuitos de servicios en la nube y créditos educativos; el gasto en APIs de modelos de lenguaje no superará 20 € durante todo el proyecto, y se prevé que sea de 0 € usando el plan gratuito de Groq.
-- **Tecnología:** el hardware disponible es un ordenador personal sin GPU dedicada para entrenamiento, por lo que se usarán modelos preentrenados y ajustes ligeros en lugar de entrenar modelos grandes desde cero.
-- **Legales:** la aplicación tratará datos personales (CV y contratos), por lo que debe cumplir el RGPD y la LOPDGDD. La recopilación de ofertas debe respetar los términos de uso de cada portal. La aplicación orienta, pero no sustituye el asesoramiento jurídico profesional.
-- **Ámbito:** el análisis de contratos se limita a contratos laborales sujetos a la legislación española y en idioma español.
+- Tiempo: El proyecto debe completarse dentro del curso académico 2026-2027, compaginándolo con el resto de módulos del ciclo. La fase de Kick-Off dispone de solo 5 días.
+- Equipo: El proyecto lo desarrolla una sola persona, que asume todos los roles (gestión, análisis, desarrollo, ciencia de datos, pruebas y documentación). Esto limita las horas y obliga a elegir qué se hace primero.
+- Presupuesto: Coste cero o mínimo. Solo se usarán herramientas gratuitas, *tiers* gratuitos de servicios en la nube y créditos educativos; el gasto en APIs de modelos de lenguaje no superará 20 € durante todo el proyecto, y se prevé que sea de 0 € usando el plan gratuito de Groq.
+- Tecnología: El hardware disponible es un ordenador personal sin GPU dedicada para entrenamiento, por lo que se usarán modelos preentrenados con ajustes ligeros, sin entrenar modelos grandes desde cero.
+- Legales: La aplicación tratará datos personales (CV y contratos), por lo que debe cumplir el RGPD y la LOPDGDD. La recopilación de ofertas debe respetar los términos de uso de cada portal. La aplicación orienta, pero no sustituye el asesoramiento jurídico profesional.
+- Ámbito: El análisis de contratos se limita a contratos laborales sujetos a la legislación española y en idioma español.
 
 ### Supuestos
 - Partimos de que los servicios gratuitos elegidos (alojamiento, base de datos y APIs de IA) mantendrán sus condiciones durante todo el desarrollo.

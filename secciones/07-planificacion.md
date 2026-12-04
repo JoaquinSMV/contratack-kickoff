@@ -15,16 +15,16 @@ El diagrama de Gantt con las seis fases que pide el enunciado nos queda así:
 | Fase | Nombre | Inicio | Fin | Duración | Responsable | Objetivos que cubre |
 |---|---|---|---|---|---|---|
 | F1 | Kick-Off y definición de requisitos | 01/12/2026 | 06/12/2026 | 1 semana | Joaquín Salvador Martín | OE1 |
-| F2 | Diseño de la arquitectura y prototipado UI | 07/12/2026 | 10/01/2027 | 5 semanas | Joaquín Salvador Martín | — (base de OE3-OE5) |
+| F2 | Diseño de la arquitectura y prototipado UI | 07/12/2026 | 10/01/2027 | 5 semanas | Joaquín Salvador Martín | Ninguno directo (prepara OE3-OE5) |
 | F3 | Desarrollo del backend, base de datos y motor de IA | 11/01/2027 | 28/02/2027 | 7 semanas | Joaquín Salvador Martín | OE2, OE3 |
 | F4 | Desarrollo del frontend y lógica de negocio | 01/03/2027 | 11/04/2027 | 6 semanas | Joaquín Salvador Martín | OE4 |
 | F5 | Integración, pruebas y corrección de errores | 12/04/2027 | 16/05/2027 | 5 semanas | Joaquín Salvador Martín | OE5 |
 | F6 | Despliegue, documentación técnica y presentación final | 17/05/2027 | 15/06/2027 | 4,5 semanas | Joaquín Salvador Martín | OE6, OE7 |
 
-**Hitos principales:**
-- **06/12/2026 — Entrega del DIP.** Fin de F1.
-- **28/02/2027 — MVP de CVMatch.** El módulo *Ataca la oferta* funciona de principio a fin en el backend. Es el punto de control más importante: si hay retraso, se aplica el plan de contingencia del riesgo R1 (sección 8).
-- **15/06/2027 — Presentación final.**
+Los hitos principales son:
+- 06/12/2026: entrega del DIP, fin de F1.
+- 28/02/2027: MVP de CVMatch. El módulo *Ataca la oferta* funciona de principio a fin en el backend. Es el punto de control más importante: si hay retraso, se aplica el plan de contingencia del riesgo R1 (sección 8).
+- 15/06/2027: presentación final.
 
 A la fase F2 le he dado más semanas pero menos horas por semana, ya que coincide con las vacaciones de Navidad.
 

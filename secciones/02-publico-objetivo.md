@@ -2,11 +2,11 @@
 
 En este apartado vamos a describir a quién va dirigida la aplicación. Contratack es para personas que buscan trabajo en España y que necesitan ayuda en dos momentos: cuando aplican a una oferta y cuando reciben un contrato.
 
-Según Eurostat, España tiene una de las tasas de paro juvenil más altas de la Unión Europea, y además mucha gente cambia de trabajo o de sector varias veces a lo largo de su vida. De ahí salen los dos segmentos principales.
+Según Eurostat, España tiene una de las tasas de paro juvenil más altas de la Unión Europea, y mucha gente cambia de trabajo o de sector varias veces a lo largo de su vida. De ahí salen los dos segmentos principales.
 
 ## 2.1 Segmentación del público
 
-### Segmento A — Jóvenes en busca de su primer empleo cualificado
+### Segmento A: Jóvenes en busca de su primer empleo cualificado
 
 | Aspecto | Descripción |
 |---|---|
@@ -15,7 +15,7 @@ Según Eurostat, España tiene una de las tasas de paro juvenil más altas de la
 | Motivación | Conseguir su primer empleo relacionado con lo que han estudiado. Saber por qué no les llaman y qué deben mejorar. Evitar que se aprovechen de su falta de experiencia (becas encubiertas, periodos de prueba largos). |
 | Frecuencia de uso | **Alta durante la búsqueda activa:** varias veces por semana (una por cada oferta a la que aplican). Uso puntual del módulo de contratos al recibir una oferta. |
 
-### Segmento B — Profesionales en reinvención o cambio de sector
+### Segmento B: Profesionales en reinvención o cambio de sector
 
 | Aspecto | Descripción |
 |---|---|
@@ -24,7 +24,7 @@ Según Eurostat, España tiene una de las tasas de paro juvenil más altas de la
 | Motivación | Traducir su experiencia anterior al lenguaje de las nuevas ofertas. Entender qué competencias les faltan para reorientarse. Asegurarse de que el nuevo contrato no empeora sus condiciones. |
 | Frecuencia de uso | **Media:** 1-2 veces por semana durante la búsqueda. Uso intensivo del módulo de contratos en el momento de la firma. |
 
-### Segmento C (secundario) — Orientadores laborales
+### Segmento C (secundario): Orientadores laborales
 
 Como no se especifica en el enunciado un máximo de segmentos, introduzco un tercero, secundario, ya que los orientadores pueden usar la aplicación con muchas personas a la vez.
 
@@ -39,39 +39,39 @@ Como no se especifica en el enunciado un máximo de segmentos, introduzco un ter
 
 A continuación, para cada segmento principal hemos creado una User Persona, es decir, un usuario inventado pero realista que nos sirve para pensar la aplicación desde su punto de vista. Cada una lleva su mapa de empatía, siguiendo el método de Nielsen Norman Group.
 
-### Persona 1 — Lucía Romero, 23 años
+### Persona 1: Lucía Romero, 23 años
 
-> *«He enviado más de 40 currículums y no me ha llamado nadie. No sé qué estoy haciendo mal.»*
+> *"He enviado más de 40 currículums y no me ha llamado nadie. No sé qué estoy haciendo mal."*
 
 | Campo | Detalle |
 |---|---|
-| Segmento | A — Primer empleo cualificado |
+| Segmento | A: Primer empleo cualificado |
 | Ubicación | Huelva |
 | Formación | CFGS Desarrollo de Aplicaciones Web, recién titulada |
 | Situación | Busca su primer empleo como desarrolladora junior. Vive con sus padres. |
 | Herramientas | LinkedIn, InfoJobs, ChatGPT, Instagram |
 | Objetivos | Conseguir un empleo de su sector en menos de 3 meses. Entender qué piden realmente las empresas. |
-| Frustraciones | No recibe respuesta y no sabe por qué. Usa el mismo CV para todas las ofertas. Le han ofrecido «prácticas» que parecían un empleo encubierto. |
-| Cómo le ayuda Contratack | Ve su porcentaje de encaje con cada oferta, descubre que le faltan palabras clave como «Git» o «APIs REST» y obtiene un CV adaptado. Cuando recibe una oferta, comprueba que el periodo de prueba es legal. |
+| Frustraciones | No recibe respuesta y no sabe por qué. Usa el mismo CV para todas las ofertas. Le han ofrecido "prácticas" que parecían un empleo encubierto. |
+| Cómo le ayuda Contratack | Ve su porcentaje de encaje con cada oferta, descubre que le faltan palabras clave como "Git" o "APIs REST" y obtiene un CV adaptado. Cuando recibe una oferta, comprueba que el periodo de prueba es legal. |
 
-#### Mapa de empatía — Lucía
+#### Mapa de empatía de Lucía
 
 | Cuadrante | Contenido |
 |---|---|
-| **¿Qué piensa y siente?** | Inseguridad: «quizá no soy suficientemente buena». Miedo a quedarse años sin trabajar de lo suyo. Ilusión por empezar. |
-| **¿Qué ve?** | Compañeros de clase que ya han encontrado trabajo. Ofertas «junior» que piden 3 años de experiencia. Publicaciones de éxito en LinkedIn. |
-| **¿Qué oye?** | «Tienes que adaptar el CV a cada oferta.» «Hay filtros automáticos que descartan los CV.» «Al principio hay que aceptar lo que salga.» |
+| **¿Qué piensa y siente?** | Inseguridad: "quizá no soy suficientemente buena". Miedo a quedarse años sin trabajar de lo suyo. Ilusión por empezar. |
+| **¿Qué ve?** | Compañeros de clase que ya han encontrado trabajo. Ofertas "junior" que piden 3 años de experiencia. Publicaciones de éxito en LinkedIn. |
+| **¿Qué oye?** | "Tienes que adaptar el CV a cada oferta." "Hay filtros automáticos que descartan los CV." "Al principio hay que aceptar lo que salga." |
 | **¿Qué dice y hace?** | Envía el mismo CV a muchas ofertas. Pregunta a ChatGPT cómo mejorar su CV, pero recibe consejos genéricos. Acepta sin leer los documentos que le envían. |
 | **Esfuerzos (dolores)** | Tiempo perdido en candidaturas sin respuesta. Desconocimiento de sus derechos laborales. Falta de feedback de las empresas. |
 | **Resultados (ganancias)** | Saber exactamente qué mejorar en cada candidatura. Ahorrar tiempo aplicando solo donde encaja. Firmar su primer contrato con seguridad. |
 
-### Persona 2 — Antonio Pérez, 46 años
+### Persona 2: Antonio Pérez, 46 años
 
-> *«Llevo 20 años trabajando, pero mi currículum no parece interesarle a nadie fuera de la hostelería.»*
+> *"Llevo 20 años trabajando, pero mi currículum no parece interesarle a nadie fuera de la hostelería."*
 
 | Campo | Detalle |
 |---|---|
-| Segmento | B — Reinvención profesional |
+| Segmento | B: Reinvención profesional |
 | Ubicación | Sevilla |
 | Formación | Bachillerato. Curso de gestión administrativa del SEPE. |
 | Situación | Ex jefe de sala en hostelería, en desempleo desde hace 6 meses. Quiere pasarse a un puesto administrativo o de atención al cliente con horario estable. Casado, con dos hijos. |
@@ -80,13 +80,13 @@ A continuación, para cada segmento principal hemos creado una User Persona, es 
 | Frustraciones | No sabe cómo presentar su experiencia para otro sector. Las plataformas de empleo le resultan confusas. En su último trabajo le hicieron firmar un contrato con horas que luego no le pagaban. |
 | Cómo le ayuda Contratack | Descubre que su experiencia en gestión de equipos y atención al cliente encaja un 68 % con ofertas administrativas y qué le falta (manejo de Excel, ERP). Antes de firmar, la app le avisa de que su salario está por debajo del convenio. |
 
-#### Mapa de empatía — Antonio
+#### Mapa de empatía de Antonio
 
 | Cuadrante | Contenido |
 |---|---|
-| **¿Qué piensa y siente?** | Preocupación económica por su familia. Sensación de que «a mi edad ya no me quieren». Desconfianza tras su experiencia con el último contrato. |
+| **¿Qué piensa y siente?** | Preocupación económica por su familia. Sensación de que "a mi edad ya no me quieren". Desconfianza tras su experiencia con el último contrato. |
 | **¿Qué ve?** | Ofertas que piden perfiles jóvenes. Anuncios de cursos de reconversión. Conocidos que han cambiado de sector con éxito. |
-| **¿Qué oye?** | «Con tu experiencia seguro que encuentras algo.» «Ahora todo se hace por internet.» «Lee bien lo que firmas.» |
+| **¿Qué oye?** | "Con tu experiencia seguro que encuentras algo." "Ahora todo se hace por internet." "Lee bien lo que firmas." |
 | **¿Qué dice y hace?** | Pide ayuda a su hija para preparar el CV. Acude a la oficina de empleo. Aplica a ofertas sin saber si encaja. |
 | **Esfuerzos (dolores)** | Brecha digital. No sabe traducir su experiencia a otro sector. Miedo a firmar un contrato desfavorable por necesidad. |
 | **Resultados (ganancias)** | Ver que su experiencia tiene valor en otros sectores. Saber qué formación concreta le falta. Firmar un contrato justo y entendido. |
