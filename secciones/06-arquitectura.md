@@ -1,16 +1,16 @@
 # 6. Arquitectura y stack tecnológico propuesto
 
-En este apartado vamos a explicar las decisiones técnicas con las que arrancamos. No es un diseño definitivo, ya que lo iremos afinando en la fase F2 (Diseño de la arquitectura y prototipado UI), pero sí he querido justificar cada elección.
+En este apartado vamos a explicar las decisiones técnicas con las que arranco. No es un diseño definitivo, ya que lo iré afinando en la fase F2 (Diseño de la arquitectura y prototipado UI), pero sí he querido justificar cada elección.
 
 ## 6.1 Diagrama de arquitectura
 
-En primer lugar, tal y como nos exige el enunciado, hemos hecho el diagrama de bloques en draw.io. Nos queda de la siguiente forma:
+En primer lugar, tal y como nos exige el enunciado, he hecho el diagrama de bloques en draw.io. Nos queda de la siguiente forma:
 
 ![Arquitectura de Contratack](../assets/arquitectura.png)
 
 *Figura 1. Arquitectura por capas de Contratack.*
 
-La arquitectura es cliente-servidor por capas. Entre la interfaz y todo lo demás ponemos una API REST, con lo cual la parte visual no sabe nada de cómo funcionan los modelos de IA por dentro. Vamos capa por capa:
+La arquitectura es cliente-servidor por capas. Entre la interfaz y todo lo demás he puesto una API REST, con lo cual la parte visual no sabe nada de cómo funcionan los modelos de IA por dentro. Vamos capa por capa:
 
 - Capa de presentación: Una aplicación web progresiva (PWA) hecha con React. Funciona en cualquier navegador y se puede instalar en el móvil como si fuera una app normal. Se comunica con el backend por HTTPS, mandando los datos en JSON y un token JWT (una especie de credencial firmada) que dice qué usuario hace la petición.
 - Capa de aplicación: Una API REST hecha con FastAPI y metida en un contenedor Docker. Tiene un servicio por módulo (usuarios, CVMatch, contratos y panel e informes); cada servicio comprueba los datos que le llegan, llama a los modelos de IA que hagan falta y guarda el resultado.
@@ -19,7 +19,7 @@ La arquitectura es cliente-servidor por capas. Entre la interfaz y todo lo demá
   - Embeddings semánticos: Convierten el CV y la oferta en vectores de números y calculan lo parecidos que son. De aquí sale el porcentaje de encaje.
   - Extracción de habilidades: Un modelo de spaCy que reconoce entidades, junto con un diccionario de habilidades, para sacar las competencias del CV y de la oferta.
   - Clasificador de cláusulas: Un modelo de scikit-learn que clasifica el texto de cada cláusula, apoyado en reglas legales concretas (por ejemplo, el máximo del periodo de prueba).
-  - Generación y explicación (LLM + RAG): El modelo de lenguaje genera el CV adaptado y explica los resultados. En los contratos usamos RAG (generación aumentada por recuperación), es decir, antes de que el modelo responda buscamos los artículos del Estatuto de los Trabajadores y del convenio que tienen que ver, y se los pasamos, para que la explicación salga de la ley y no de lo que el modelo "recuerda".
+  - Generación y explicación (LLM + RAG): El modelo de lenguaje genera el CV adaptado y explica los resultados. En los contratos uso RAG (generación aumentada por recuperación), es decir, antes de que el modelo responda la aplicación busca los artículos del Estatuto de los Trabajadores y del convenio que tienen que ver, y se los pasa, para que la explicación salga de la ley y no de lo que el modelo "recuerda".
 - Capa de datos: PostgreSQL con la extensión pgvector, que nos deja guardar en la misma base de datos los datos normales (usuarios, ofertas, análisis) y los vectores de los embeddings, y buscar por parecido. Los documentos originales van a un almacenamiento de archivos aparte y se borran solos a los 30 días.
 - Pipeline de datos: Un proceso que se ejecuta una vez por semana, recoge ofertas públicas, las limpia, quita las repetidas, saca sus habilidades y las guarda en la base de datos. De aquí se alimenta el panel de habilidades más pedidas.
 
@@ -30,10 +30,10 @@ Para que se entienda cómo encajan las capas, este sería el recorrido cuando un
 
 1. El usuario sube su CV y pega la oferta en la aplicación.
 2. La API saca el texto de los dos documentos y quita los datos personales (nombre, DNI, dirección) antes de mandar nada fuera.
-3. Calculamos los embeddings y lo parecidos que son el CV y la oferta, que es el porcentaje de encaje.
-4. Sacamos las habilidades de los dos textos y las comparamos para ver cuáles faltan.
+3. La API calcula los embeddings y lo parecidos que son el CV y la oferta, que es el porcentaje de encaje.
+4. Saca las habilidades de los dos textos y las comparamos para ver cuáles faltan.
 5. El LLM genera el CV adaptado y la explicación de los resultados.
-6. Guardamos el resultado en la base de datos y se lo mostramos al usuario.
+6. El resultado se guarda en la base de datos y se le muestra al usuario.
 
 ## 6.2 Stack tecnológico
 

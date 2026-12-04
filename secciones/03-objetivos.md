@@ -1,16 +1,16 @@
 # 3. Objetivos del proyecto
 
-En este apartado vamos a fijar qué queremos conseguir con el proyecto, en tres niveles: el objetivo general, los objetivos específicos y las restricciones y supuestos de los que partimos.
+En este apartado vamos a fijar qué quiero conseguir con el proyecto, en tres niveles: el objetivo general, los objetivos específicos y las restricciones y supuestos de los que parto.
 
 ## 3.1 Objetivo general
 
 **Desarrollar y desplegar una aplicación web multiplataforma basada en modelos de inteligencia artificial que permita a las personas que buscan empleo en España medir y mejorar el encaje de su currículum con una oferta de trabajo y detectar cláusulas irregulares en su contrato laboral antes de firmarlo.**
 
-Este objetivo se puede comprobar: al terminar el proyecto deberemos tener una aplicación accesible desde internet en la que un usuario pueda hacer los dos análisis (CV frente a oferta y análisis de contrato) de principio a fin.
+Este objetivo se puede comprobar: al terminar el proyecto deberé tener una aplicación accesible desde internet en la que un usuario pueda hacer los dos análisis (CV frente a oferta y análisis de contrato) de principio a fin.
 
 ## 3.2 Objetivos específicos
 
-Para los objetivos específicos hemos seguido el criterio SMART, que significa que cada uno tiene que ser específico, medible, alcanzable, relevante y con fecha:
+Para los objetivos específicos he seguido el criterio SMART, que significa que cada uno tiene que ser específico, medible, alcanzable, relevante y con fecha:
 
 | # | Objetivo específico | Indicador de éxito | Fecha estimada |
 |---|---|---|---|
@@ -28,13 +28,13 @@ Para los objetivos específicos hemos seguido el criterio SMART, que significa q
 - Tiempo: El proyecto debe completarse dentro del curso académico 2026-2027, compaginándolo con el resto de módulos del ciclo. La fase de Kick-Off dispone de solo 5 días.
 - Equipo: El proyecto al final lo tengo que desarrollar yo solo, así que me toca hacer todos los roles (gestión, análisis, desarrollo, ciencia de datos, pruebas y documentación). Esto limita mucho las horas y me obliga a elegir qué hago primero.
 - Presupuesto: Coste cero o mínimo. Solo se usarán herramientas gratuitas, *tiers* gratuitos de servicios en la nube y créditos educativos; el gasto en APIs de modelos de lenguaje no superará 20 € durante todo el proyecto, y se prevé que sea de 0 € usando el plan gratuito de Groq.
-- Tecnología: Trabajo con un portátil con una NVIDIA GeForce RTX 5060 Laptop (8 GB de memoria de vídeo) y 32 GB de RAM. Con eso puedo hacer ajustes ligeros de modelos y ejecutar un LLM pequeño en local con Ollama, pero no da para entrenar modelos grandes desde cero, así que usaremos modelos preentrenados.
+- Tecnología: Trabajo con un portátil con una NVIDIA GeForce RTX 5060 Laptop (8 GB de memoria de vídeo) y 32 GB de RAM. Con eso puedo hacer ajustes ligeros de modelos y ejecutar un LLM pequeño en local con Ollama, pero no da para entrenar modelos grandes desde cero, así que usaré modelos preentrenados.
 - Legales: La aplicación tratará datos personales (CV y contratos), por lo que debe cumplir el RGPD y la LOPDGDD. La recopilación de ofertas debe respetar los términos de uso de cada portal. La aplicación orienta, pero no sustituye el asesoramiento jurídico profesional.
 - Ámbito: El análisis de contratos se limita a contratos laborales sujetos a la legislación española y en idioma español.
 
 ### Supuestos
-- Partimos de que los servicios gratuitos elegidos (alojamiento, base de datos y APIs de IA) mantendrán sus condiciones durante todo el desarrollo.
-- Partimos de que existen suficientes ofertas de empleo públicas y accesibles para construir el conjunto de datos.
-- Partimos de que es posible conseguir al menos 30 contratos laborales reales anonimizados o plantillas oficiales (por ejemplo, los modelos del SEPE) para construir el conjunto de prueba del módulo de contratos.
-- Partimos de que se podrá contar con al menos 10-20 usuarios de prueba (compañeros de clase, familiares y contactos) para validar la aplicación.
-- Partimos de que el profesor validará la idea sin cambios sustanciales de alcance.
+- Parto de que los servicios gratuitos elegidos (alojamiento, base de datos y APIs de IA) mantendrán sus condiciones durante todo el desarrollo.
+- Parto de que existen suficientes ofertas de empleo públicas y accesibles para construir el conjunto de datos.
+- Parto de que es posible conseguir al menos 30 contratos laborales reales anonimizados o plantillas oficiales (por ejemplo, los modelos del SEPE) para construir el conjunto de prueba del módulo de contratos.
+- Parto de que se podrá contar con al menos 10-20 usuarios de prueba (compañeros de clase, familiares y contactos) para validar la aplicación.
+- Parto de que el profesor validará la idea sin cambios sustanciales de alcance.

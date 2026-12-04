@@ -1,6 +1,6 @@
 # 10. Glosario de términos
 
-En este apartado recogemos los términos técnicos y del ámbito laboral que aparecen en el documento:
+En este apartado recojo los términos técnicos y del ámbito laboral que aparecen en el documento:
 
 | Término | Definición |
 |---|---|

@@ -1,6 +1,6 @@
 # 11. Referencias y bibliografía
 
-Por último, estas son las fuentes que hemos consultado para hacer el documento, en formato APA 7.ª edición y por orden alfabético:
+Por último, estas son las fuentes que he consultado para hacer el documento, en formato APA 7.ª edición y por orden alfabético:
 
 Brooke, J. (1996). SUS: A "quick and dirty" usability scale. En P. W. Jordan, B. Thomas, B. A. Weerdmeester y I. L. McClelland (Eds.), *Usability evaluation in industry* (pp. 189–194). Taylor & Francis.
 

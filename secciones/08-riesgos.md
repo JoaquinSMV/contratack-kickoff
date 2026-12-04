@@ -1,8 +1,8 @@
 # 8. Análisis de riesgos
 
-En este apartado vamos a ver los riesgos que más pueden afectar al proyecto, ya sea al alcance, a los plazos, a la calidad o a la parte legal. Para cada uno indicamos la probabilidad, el impacto y un plan de mitigación con lo que haremos para evitarlo y, cuando tiene sentido, qué haremos si llega a pasar (contingencia).
+En este apartado vamos a ver los riesgos que más pueden afectar al proyecto, ya sea al alcance, a los plazos, a la calidad o a la parte legal. Para cada uno indico la probabilidad, el impacto y un plan de mitigación con lo que haré para evitarlo y, cuando tiene sentido, qué haré si llega a pasar (contingencia).
 
-El nivel de riesgo sale de juntar probabilidad e impacto. Los de nivel crítico los revisaremos cada semana en el tablero de GitHub Projects.
+El nivel de riesgo sale de juntar probabilidad e impacto. Los de nivel crítico los revisaré cada semana en el tablero de GitHub Projects.
 
 | ID | Riesgo identificado | Probabilidad | Impacto | Nivel | Plan de mitigación |
 |---|---|---|---|---|---|

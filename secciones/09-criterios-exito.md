@@ -1,6 +1,6 @@
 # 9. Criterios de éxito del proyecto
 
-En este apartado vamos a definir qué tiene que cumplirse para dar el proyecto por bueno. Consideraremos que Contratack ha salido bien si, el día de la presentación final (15/06/2027), se cumple lo siguiente:
+En este apartado vamos a definir qué tiene que cumplirse para dar el proyecto por bueno. Consideraré que Contratack ha salido bien si, el día de la presentación final (15/06/2027), se cumple lo siguiente:
 
 | ID | Criterio de éxito | Cómo se mide |
 |---|---|---|

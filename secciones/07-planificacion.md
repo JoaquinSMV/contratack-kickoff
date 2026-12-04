@@ -87,4 +87,4 @@ A la fase F2 le he dado más semanas pero menos horas por semana, ya que coincid
 | F6 | 36 | 12 % | 4,5 | 8 |
 | **Total** | **296** | **100 %** | **28,5** | **10,4 (media)** |
 
-Las fases F3 y F4 se llevan la mitad de las horas, ya que es donde desarrollamos los modelos de IA. F1 tiene muchas horas en una sola semana porque coincide con la entrega de este documento.
+Las fases F3 y F4 se llevan la mitad de las horas, ya que es donde desarrollo los modelos de IA. F1 tiene muchas horas en una sola semana porque coincide con la entrega de este documento.

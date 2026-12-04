@@ -37,7 +37,7 @@ Como no se especifica en el enunciado un máximo de segmentos, introduzco un ter
 
 ## 2.2 User Personas
 
-A continuación, para cada segmento principal hemos creado una User Persona, es decir, un usuario inventado pero realista que nos sirve para pensar la aplicación desde su punto de vista. Cada una lleva su mapa de empatía, siguiendo el método de Nielsen Norman Group.
+A continuación, para cada segmento principal he creado una User Persona, es decir, un usuario inventado pero realista que me sirve para pensar la aplicación desde su punto de vista. Cada una lleva su mapa de empatía, siguiendo el método de Nielsen Norman Group.
 
 ### Persona 1: Lucía Romero, 23 años
 
@@ -92,8 +92,8 @@ A continuación, para cada segmento principal hemos creado una User Persona, es 
 | **Resultados (ganancias)** | Ver que su experiencia tiene valor en otros sectores. Saber qué formación concreta le falta. Firmar un contrato justo y entendido. |
 
 ## 2.3 Qué nos aportan las personas para el diseño
-Con las dos personas sacamos varias decisiones para el diseño:
+Con las dos personas saco varias decisiones para el diseño:
 
 - Lucía: Quiere algo rápido y moderno, y lo que más le importa es el porcentaje de encaje y el CV adaptado, con lo cual su módulo es *Ataca la oferta*.
 - Antonio: Necesita una interfaz muy sencilla, explicaciones sin tecnicismos y poder fiarse de lo que le dice la aplicación, así que para él pesa más *Defiende tu contrato*.
-- Los dos: Justifican que pongamos requisitos de usabilidad exigentes (ver RNF-03) y que cada resultado de la IA vaya con una explicación que se entienda.
+- Los dos: Justifican que ponga requisitos de usabilidad exigentes (ver RNF-03) y que cada resultado de la IA vaya con una explicación que se entienda.
