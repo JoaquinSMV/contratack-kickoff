@@ -26,9 +26,9 @@ Para los objetivos específicos hemos seguido el criterio SMART, que significa q
 
 ### Restricciones
 - Tiempo: El proyecto debe completarse dentro del curso académico 2026-2027, compaginándolo con el resto de módulos del ciclo. La fase de Kick-Off dispone de solo 5 días.
-- Equipo: El proyecto lo desarrolla una sola persona, que asume todos los roles (gestión, análisis, desarrollo, ciencia de datos, pruebas y documentación). Esto limita las horas y obliga a elegir qué se hace primero.
+- Equipo: El proyecto al final lo tengo que desarrollar yo solo, así que me toca hacer todos los roles (gestión, análisis, desarrollo, ciencia de datos, pruebas y documentación). Esto limita mucho las horas y me obliga a elegir qué hago primero.
 - Presupuesto: Coste cero o mínimo. Solo se usarán herramientas gratuitas, *tiers* gratuitos de servicios en la nube y créditos educativos; el gasto en APIs de modelos de lenguaje no superará 20 € durante todo el proyecto, y se prevé que sea de 0 € usando el plan gratuito de Groq.
-- Tecnología: El hardware disponible es un ordenador personal sin GPU dedicada para entrenamiento, por lo que se usarán modelos preentrenados con ajustes ligeros, sin entrenar modelos grandes desde cero.
+- Tecnología: Trabajo con un portátil con una NVIDIA GeForce RTX 5060 Laptop (8 GB de memoria de vídeo) y 32 GB de RAM. Con eso puedo hacer ajustes ligeros de modelos y ejecutar un LLM pequeño en local con Ollama, pero no da para entrenar modelos grandes desde cero, así que usaremos modelos preentrenados.
 - Legales: La aplicación tratará datos personales (CV y contratos), por lo que debe cumplir el RGPD y la LOPDGDD. La recopilación de ofertas debe respetar los términos de uso de cada portal. La aplicación orienta, pero no sustituye el asesoramiento jurídico profesional.
 - Ámbito: El análisis de contratos se limita a contratos laborales sujetos a la legislación española y en idioma español.
 
